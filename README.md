@@ -1,16 +1,53 @@
-# React + Vite
+# Real-Time AI Conversation App 🤖
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive, voice-based AI companion for children built with React, OpenAI APIs, and TailwindCSS.
 
-Currently, two official plugins are available:
+## Features ✨
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Voice Interaction**: Talk to the AI using your microphone (Whisper STT).
+- **Dynamic Responses**: The AI responds with friendly, context-aware speech (GPT-4o + TTS).
+- **Visual Feedback**: Real-time audio visualizer and "Thinking" states.
+- **Interactive Tools**: The AI can change the displayed image on command (e.g., "Show me a red car").
+- **Safety**: Child-friendly system prompt and error handling.
 
-## React Compiler
+## Tech Stack 🛠️
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend**: React (Vite)
+- **Styling**: TailwindCSS v4
+- **AI**: OpenAI API (Whisper, GPT-4o, TTS)
+- **State Management**: React Hooks (`useAudioRecorder`, `useConversation`)
 
-## Expanding the ESLint configuration
+## Getting Started 🚀
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js (v18+)
+- An OpenAI API Key
+
+### Installation
+
+1.  Clone the repository:
+    ```bash
+    git clone https://github.com/YOUR_USERNAME/real-time-ai-conversation.git
+    cd real-time-ai-conversation
+    ```
+
+2.  Install dependencies:
+    ```bash
+    npm install
+    ```
+
+### Running the App
+
+1.  Start the development server:
+    ```bash
+    npm run dev
+    ```
+
+2.  Open your browser at `http://localhost:5173`.
+
+3.  Enter your **OpenAI API Key** when prompted. The key is stored locally in your browser's session storage.
+
+## License 📄
+
+MIT
